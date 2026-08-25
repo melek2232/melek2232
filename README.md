@@ -50,8 +50,8 @@ Here are some ideas to get you started:
 A combined hardware/software project: a functional specification (cahier des charges) for an autonomous logistics cart, plus a Raspberry Pi inventory system using barcode scanning and YOLOv8-based SMD reel detection, with ONNX Runtime inference.
 
 ### 📫 Get in Touch
-- 📧 Email: *your-email@example.com*
-- 💼 LinkedIn: *your-linkedin-url*
+- 📧 Email: *melekchourabi@gmail.com*
+- 💼 LinkedIn: *www.linkedin.com/in/chourabi-melek-62291a182*
 
 ---
 <p align="center"><i>Thanks for stopping by — feel free to explore my repositories!</i></p>
