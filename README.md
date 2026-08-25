@@ -14,3 +14,44 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<h1 align="center">Hi, I'm Melek 👋</h1>
+<h3 align="center">Electrical Engineering Student @ ENIT | Embedded Systems & Applied AI</h3>
+
+<p align="center">
+  Building practical solutions at the intersection of hardware, embedded software, and computer vision.
+</p>
+
+---
+
+### 🎓 About Me
+- Electrical Engineering student at **ENIT** (École Nationale d'Ingénieurs de Tunis) — Génie Électrique
+- Passionate about **embedded systems**, **electronics**, and **applied AI**
+- Hands-on, practical approach — I like building things end-to-end, from hardware to software
+- Currently exploring computer vision on edge devices (Raspberry Pi)
+
+### 🛠️ Skills
+
+**Embedded / Hardware**
+![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberry-pi&logoColor=white)
+![Digital Electronics](https://img.shields.io/badge/-Digital%20Electronics-333333?style=flat-square)
+
+**Software & AI**
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/-YOLOv8-111111?style=flat-square)
+![ONNX](https://img.shields.io/badge/-ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+
+**Documentation**
+![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+
+### 📌 Featured Project
+
+**[Intelligent Inventory & Logistics Cart System](https://github.com/your-username/portfolio/tree/main/docs/inventory-management-system)**
+A combined hardware/software project: a functional specification (cahier des charges) for an autonomous logistics cart, plus a Raspberry Pi inventory system using barcode scanning and YOLOv8-based SMD reel detection, with ONNX Runtime inference.
+
+### 📫 Get in Touch
+- 📧 Email: *your-email@example.com*
+- 💼 LinkedIn: *your-linkedin-url*
+
+---
+<p align="center"><i>Thanks for stopping by — feel free to explore my repositories!</i></p>
