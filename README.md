@@ -17,13 +17,13 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [ROS 2 lidar robot](https://github.com/melek2232/portfolio/tree/main/ros2-lidar-robot) | Real robot with live SLAM mapping, a PC web panel and a safety layer; Nav2 navigation with lidar odometry, validated in simulation (ENIT BE) | ROS 2 Jazzy, slam_toolbox, Nav2, Python, Arduino |
+| [ROS 2 lidar robot](https://github.com/melek2232/-portfolio/tree/main/ros2-lidar-robot) | Real robot with live SLAM mapping, a PC web panel and a safety layer; Nav2 navigation with lidar odometry, validated in simulation (ENIT BE) | ROS 2 Jazzy, slam_toolbox, Nav2, Python, Arduino |
 | [BeagleBone real-time motor control](https://github.com/melek2232/beaglebone-pwm-motor-rt) | Linux kernel module: 1 kHz real-time thread, hardware PWM, encoder speed measurement and a fixed-point PI loop | C, PREEMPT_RT, Device Tree |
 | [ROS 2 System Builder](https://github.com/melek2232/ros2-system-builder) ([live demo](https://melek2232.github.io/ros2-system-builder/)) | No-code editor that generates a ready-to-build ROS 2 workspace for a Raspberry Pi (in development) | JavaScript, ROS 2, Modbus, CAN, MQTT |
-| [Intelligent inventory cart](https://github.com/melek2232/portfolio/tree/main/inventory-cart-rpi-yolo) | Hand-pushed logistics cart (SolidWorks) with a Raspberry Pi that cross-checks a YOLOv8 reel count against barcode scans (Sagemcom internship) | Raspberry Pi, ONNX Runtime, OpenCV |
-| [Cable cut detection](https://github.com/melek2232/portfolio/tree/main/cable-cut-detection-pfa) | 25 kHz supervision signal, PIC12F675 detector on a custom KiCad PCB (PFA, team of 2) | PIC12F675, KiCad, analog design |
+| [Intelligent inventory cart](https://github.com/melek2232/-portfolio/tree/main/inventory-cart-rpi-yolo) | Hand-pushed logistics cart (SolidWorks) with a Raspberry Pi that cross-checks a YOLOv8 reel count against barcode scans (Sagemcom internship) | Raspberry Pi, ONNX Runtime, OpenCV |
+| [Cable cut detection](https://github.com/melek2232/-portfolio/tree/main/cable-cut-detection-pfa) | 25 kHz supervision signal, PIC12F675 detector on a custom KiCad PCB (PFA, team of 2) | PIC12F675, KiCad, analog design |
 
-All projects: **[portfolio](https://github.com/melek2232/portfolio)**
+All projects: **[portfolio](https://github.com/melek2232/-portfolio)**
 
 ### Skills
 
