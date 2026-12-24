@@ -24,9 +24,9 @@
       <p>Maps a room live with a 2D lidar while I drive it from a web panel. Click-to-go navigation works in simulation, hardware test next.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/melek2232/-portfolio/blob/main/self-balancing-robot-stm32/README.md"><img src="https://raw.githubusercontent.com/melek2232/-portfolio/main/self-balancing-robot-stm32/images/simulation.gif" alt="Self-balancing robot (in development)"></a>
+      <a href="https://github.com/melek2232/-portfolio/blob/main/self-balancing-robot-stm32/README.md"><img src="https://raw.githubusercontent.com/melek2232/-portfolio/main/assets/card-balancing.png" alt="Self-balancing robot (in development)"></a>
       <h4><a href="https://github.com/melek2232/-portfolio/blob/main/self-balancing-robot-stm32/README.md">Self-balancing robot (in development)</a></h4>
-      <p>STM32 firmware with four FreeRTOS tasks, PID and Kalman filter. The animation is a simulation running the robot's C code. Built with Mohamed Gabsi.</p>
+      <p>Stays upright by correcting its wheels 200 times per second. STM32 firmware with four FreeRTOS tasks. Built with Mohamed Gabsi.</p>
     </td>
   </tr>
   <tr>
