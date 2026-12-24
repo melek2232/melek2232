@@ -21,7 +21,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/melek2232/-portfolio/blob/main/ros2-lidar-robot/README.md"><img src="https://raw.githubusercontent.com/melek2232/-portfolio/main/assets/card-robot.jpg" alt="ROS 2 lidar robot"></a>
       <h4><a href="https://github.com/melek2232/-portfolio/blob/main/ros2-lidar-robot/README.md">ROS 2 lidar robot</a></h4>
-      <p>Maps a room live with a 2D lidar and drives to a goal clicked on the map, without wheel encoders or an IMU.</p>
+      <p>Maps a room live with a 2D lidar while I drive it from a web panel. Click-to-go navigation works in simulation, hardware test next.</p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/melek2232/-portfolio/blob/main/self-balancing-robot-stm32/README.md"><img src="https://raw.githubusercontent.com/melek2232/-portfolio/main/self-balancing-robot-stm32/images/simulation.gif" alt="Self-balancing robot (in development)"></a>
